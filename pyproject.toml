@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=61.0", "wheel"]
+build-backend = "setuptools.backends.legacy:build"
+
+[project]
+name = "dev-local-knowledge-engine"
+version = "0.1.0"
+description = "An offline-first RAG system that indexes your local codebase and documentation to enable secure, private Q&A and context-aware assistance without cloud dependency."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+keywords = ["python", "llama-index", "chromadb", "click", "fastapi"]
+dependencies = ["chromadb", "llama_index", "pydantic", "sqlalchemy"]
+
+[project.urls]
+Homepage = "https://github.com/{GITHUB_USERNAME}/dev-local-knowledge-engine"
